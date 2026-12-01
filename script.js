@@ -1,1 +1,1 @@
-document.querySelector('#load-map').addEventListener('click',()=>{const frame=document.createElement('iframe');frame.title='Google Maps: Depiloteka by Lara, Moralzarzal';frame.src='https://maps.google.com/maps?q=Calle%20de%20la%20Iglesia%201%2C%20Moralzarzal%2C%20Madrid%2C%20Espa%C3%B1a&output=embed';frame.loading='lazy';frame.referrerPolicy='no-referrer-when-downgrade';frame.allowFullscreen=true;document.querySelector('#map-frame').append(frame);frame.tabIndex=0;frame.focus();},{once:true});
+// No JavaScript required for the embedded map.
